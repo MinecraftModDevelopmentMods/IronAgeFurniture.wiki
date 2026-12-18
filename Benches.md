@@ -34,9 +34,9 @@ Makes **6 Log Benches**. Use three matching logs straight from the tree. It's a 
 
 Craft a Bench or Back Bench with **1 carpet** in any arrangement to pad it. All 16 carpet colours work. You can join padded sections in different colours to make a striped seat.
 
-> **Dark oak in 0.5.0.110021**
->
-> Adding carpet to a plain dark oak Bench gives you an **oak** Padded Bench. Check the output before crafting. The dark oak Back Bench and Storage Bench keep their wood when padded.
+For example, a **dark oak Bench** and a red carpet make a **dark oak Padded Bench** with a red cushion.
+
+> **Playing 0.5.0.110021?** Adding carpet to a backless dark oak Bench gives you an oak frame in that version. Update to **0.5.1.110021** to keep the dark oak frame when crafting. Benches you already made will stay the same.
 
 ## Storage Bench
 

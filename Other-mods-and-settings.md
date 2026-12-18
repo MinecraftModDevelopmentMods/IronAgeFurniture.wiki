@@ -2,10 +2,12 @@
 
 For Minecraft 1.10.2, use Forge 12.18.3.2511 and put both of these files in the `mods` folder on the client and server.
 
-* [Iron Age Furniture 0.5.0.110021](https://www.curseforge.com/minecraft/mc-mods/ironagefurniture/files/10405572)
+* [Iron Age Furniture 0.5.1.110021](https://www.curseforge.com/minecraft/mc-mods/ironagefurniture/files/10411113)
 * [Skys Furniture Core 0.1.0.110021](https://www.curseforge.com/minecraft/mc-mods/skysfurniturecore/files/10394577)
 
 Core provides the shared furniture behaviour. The furniture and crafting recipes come from Iron Age Furniture. If you're setting up a server, give each player the same mod versions and furniture settings.
+
+> **Using Iron Age Brewing?** If your build requires Iron Age Furniture 0.5.0.110021 exactly, stay on [0.5.0.110021](https://www.curseforge.com/minecraft/mc-mods/ironagefurniture/files/10405572) until you have a Brewing build that accepts 0.5.1.110021. Forge checks this when the game starts.
 
 ## Optional additions
 

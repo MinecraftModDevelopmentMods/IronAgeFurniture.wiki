@@ -2,9 +2,11 @@
 
 # Iron Age Furniture
 
-**Minecraft 1.10.2 · Forge · Iron Age Furniture 0.5.0.110021**
+**Minecraft 1.10.2 · Forge · Iron Age Furniture 0.5.1.110021**
 
 Pull up a chair, lay the table for dinner or turn a corner of the kitchen into a pantry. Dining chairs tuck under the table, drawers open separately and you can carry a whole tray of produce out to a market stall.
+
+In **0.5.1.110021**, [dark oak Benches](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/wiki/Benches#padded-benches) keep their dark oak frames when you add carpet.
 
 **[Find a crafting recipe →](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/wiki/Crafting-recipes)**
 
@@ -42,8 +44,8 @@ With **11 matching wooden slabs and 6 sticks** you can make a table and two chai
 
 ## Installation and existing worlds
 
-Install [Iron Age Furniture](https://www.curseforge.com/minecraft/mc-mods/ironagefurniture/files/10405572) and [Skys Furniture Core](https://www.curseforge.com/minecraft/mc-mods/skysfurniturecore/files/10394577) on the client and server. This guide follows the [1.10.2 release](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/releases/tag/0.5.0.110021). Furniture and recipes can differ on other Minecraft versions.
+Install [Iron Age Furniture](https://www.curseforge.com/minecraft/mc-mods/ironagefurniture/files/10411113) and [Skys Furniture Core](https://www.curseforge.com/minecraft/mc-mods/skysfurniturecore/files/10394577) on the client and server. This guide follows the [1.10.2 release](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/releases/tag/0.5.1.110021). Furniture and recipes can differ on other Minecraft versions.
 
 * [Other mods and settings](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/wiki/Other-mods-and-settings) covers optional wood types, extra metals and missing recipes.
 * [Replacing Crayfish furniture](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/wiki/Replacing-Crayfish-furniture) lists what converts and how to check the contents of your cupboards on a copy of your world.
-* [Iron Age Brewing](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki) adds drinks, ageing and distilling. [Skys Furniture Core](https://github.com/MinecraftModDevelopmentMods/SkysFurnitureCore/wiki) has a separate guide for modders.
+* [Iron Age Brewing](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki) adds drinks, ageing and distilling. [Check which Furniture version your Brewing build needs](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/wiki/Other-mods-and-settings#what-to-install) before updating. [Skys Furniture Core](https://github.com/MinecraftModDevelopmentMods/SkysFurnitureCore/wiki) has a separate guide for modders.

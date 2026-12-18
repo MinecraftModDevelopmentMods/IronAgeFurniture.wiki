@@ -1,4 +1,4 @@
-Choose a furniture name to see its **full crafting grid and controls**. These are the standard Forge 1.10.2 recipes for Iron Age Furniture 0.5.0.110021. A modpack can change them.
+Choose a furniture name to see its **full crafting grid and controls**. These are the standard Forge 1.10.2 recipes for Iron Age Furniture 0.5.1.110021. A modpack can change them.
 
 Use matching oak, spruce, birch, jungle, acacia or dark oak throughout a recipe. Ordinary sticks work with every wood. Where a recipe calls for a chest, use a **regular chest**.
 
@@ -31,7 +31,7 @@ For these upgrades, put the ingredients in any arrangement. Each makes one.
 | [Storage Bench](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/wiki/Benches#storage-bench) | Plain backless Bench + chest |
 | [Cushioned Storage Bench](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/wiki/Benches#storage-bench) | Storage Bench + carpet to add or change the cushion |
 
-Check the output when padding a **dark oak Bench**. In this version the backless recipe gives an oak Padded Bench.
+As of 0.5.1.110021, you can [pad a dark oak Bench](https://github.com/MinecraftModDevelopmentMods/IronAgeFurniture/wiki/Benches#padded-benches) with any carpet colour and keep the dark oak frame.
 
 ## Beds
 

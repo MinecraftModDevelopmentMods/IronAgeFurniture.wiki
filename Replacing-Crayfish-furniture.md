@@ -1,4 +1,4 @@
-These instructions cover **MrCrayfish's Furniture Mod (CFM) 4.1.2** and **Iron Age Furniture 0.5.0.110021** on Minecraft 1.10.2. If your world has furniture outside the list below, you can keep both mods installed.
+These instructions cover **MrCrayfish's Furniture Mod (CFM) 4.1.2** and **Iron Age Furniture 0.5.1.110021** on Minecraft 1.10.2. If your world has furniture outside the list below, you can keep both mods installed.
 
 ## Try one chair first
 
